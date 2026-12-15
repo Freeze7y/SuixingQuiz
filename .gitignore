@@ -1,0 +1,9 @@
+*.jks
+*.keystore
+*.txt
+*.apk
+*.idsig
+*.dex
+*.jar
+assets/
+classes/
