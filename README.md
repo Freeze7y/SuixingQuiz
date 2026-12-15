@@ -1,8 +1,10 @@
 # 随行练习 SuixingQuiz
 
+当前版本为 v1.0 正式版。
+
 免费开源的离线刷题工具。无需登录，题库、笔记和进度保存在本机。内置三道示例题，可自行导入题库。
 
-[下载 Android 安装包](https://github.com/Freeze7y/SuixingQuiz/releases/latest/download/SuixingQuiz-v3.2.apk) · [下载单文件网页版](https://github.com/Freeze7y/SuixingQuiz/releases/latest/download/index.html) · [所有版本](https://github.com/Freeze7y/SuixingQuiz/releases)
+[下载 Android 安装包](https://github.com/Freeze7y/SuixingQuiz/releases/latest/download/SuixingQuiz-v1.0.apk) · [下载单文件网页版](https://github.com/Freeze7y/SuixingQuiz/releases/latest/download/index.html) · [所有版本](https://github.com/Freeze7y/SuixingQuiz/releases)
 
 ## 开始练习
 
